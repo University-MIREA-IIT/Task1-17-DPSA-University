@@ -7,8 +7,8 @@ include_directories(.)
 
 add_executable(Task1_17_DPSA_University
         source/main.cpp
-        include/cars.h
-        include/owner.h
-        include/utils.h
         source/modules/cars.cpp
-        source/modules/utils.cpp)
+        source/modules/utils.cpp
+        include/utils.h
+        include/owner.h
+        include/cars.h)

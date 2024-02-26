@@ -1,4 +1,5 @@
-#pragma once
+#ifndef TASK1_17_DPSA_UNIVERSITY_OWNER_H
+#define TASK1_17_DPSA_UNIVERSITY_OWNER_H
 
 #include <string>
 
@@ -16,3 +17,5 @@ struct Owner {
     string second_name;
     string address;
 };
+
+#endif //TASK1_17_DPSA_UNIVERSITY_OWNER_H

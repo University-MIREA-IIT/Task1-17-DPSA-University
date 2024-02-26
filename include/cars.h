@@ -1,11 +1,12 @@
-#pragma once
+#ifndef TASK1_17_DPSA_UNIVERSITY_CARS_H
+#define TASK1_17_DPSA_UNIVERSITY_CARS_H
 
+#include <vector>
 #include <string>
+#include <chrono>
 #include <ctime>
 
 #include "./owner.h"
-
-using namespace std;
 
 struct Number {
     string region_code;
@@ -18,23 +19,64 @@ struct Car {
     string model;
     string color;
     Owner owner;
-    struct tm *last_inspect_time;
+    time_t last_inspect_date;
 };
 
-struct CarsTable {
+struct CarsTable_Task1 {
     int n;
-    const int N;
+    int N;
     Car *cars;
 };
 
-void PrintTable(CarsTable &cars_table);
-
 class Task1 {
 public:
-    CarsTable cars_table;
+    CarsTable_Task1 cars_table {};
 
+    void PrintTable();
     bool AddNewCar(Car &car);
     bool DeleteCarByNumericCode(int &numeric_code);
 
-    explicit Task1(CarsTable _cars_table);
+    Task1();
+
+    void Start();
 };
+
+struct CarsTable_Task2 {
+    int n;
+    int N;
+    vector<Car> cars;
+};
+
+class Task2 {
+public:
+    CarsTable_Task2 cars_table {};
+
+    void PrintTable();
+    bool AddNewCar(Car &car);
+    bool DeleteCarByNumericCode(int &numeric_code);
+
+    Task2();
+
+    void Start();
+};
+
+struct CarsTable_Task3 {
+    int n;
+    int N;
+    Car *cars;
+};
+
+class Task3 {
+public:
+    CarsTable_Task3 cars_table;
+
+    void PrintTable();
+    bool AddNewCar(Car &car);
+    bool DeleteCarByNumericCode(int &numeric_code);
+
+    Task3();
+
+    void Start();
+};
+
+#endif //TASK1_17_DPSA_UNIVERSITY_CARS_H
