@@ -13,9 +13,9 @@ using namespace std;
  * @param address Owner address
  */
 struct Owner {
-    string first_name;
-    string second_name;
-    string address;
+    string first_name; // Имя владельца
+    string second_name; // Фамилия владельца
+    string address; // Адрес проживания
 };
 
 #endif //TASK1_17_DPSA_UNIVERSITY_OWNER_H
